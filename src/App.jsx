@@ -1,17 +1,17 @@
 const env = import.meta.env
 
 const raw = [
-  { url: env.VITE_TEAM1_URL, name: env.VITE_TEAM1_NAME },
-  { url: env.VITE_TEAM2_URL, name: env.VITE_TEAM2_NAME },
-  { url: env.VITE_TEAM3_URL, name: env.VITE_TEAM3_NAME },
-  { url: env.VITE_TEAM4_URL, name: env.VITE_TEAM4_NAME },
+  { url: env.VITE_TEAM1_URL, name: env.VITE_TEAM1_NAME, fallback: '제주 바다 플로깅' },
+  { url: env.VITE_TEAM2_URL, name: env.VITE_TEAM2_NAME, fallback: '오늘의 탄소배출량' },
+  { url: env.VITE_TEAM3_URL, name: env.VITE_TEAM3_NAME, fallback: '제주그린루틴' },
+  { url: env.VITE_TEAM4_URL, name: env.VITE_TEAM4_NAME, fallback: '에코볼' },
 ]
 
-const teams = raw.map(({ url, name }, i) => {
+const teams = raw.map(({ url, name, fallback }, i) => {
   const href = (url || '').trim()
   return {
     no: `${i + 1}조`,
-    name: (name || '').trim(),
+    name: (name || '').trim() || fallback,
     href: /^https?:\/\//i.test(href) ? href : '',
   }
 })

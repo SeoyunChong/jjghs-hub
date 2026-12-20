@@ -16,7 +16,7 @@ npm run dev
 2. 프로젝트의 **Settings > Environment Variables**를 엽니다.
 3. `.env.example`의 변수 8개를 추가합니다.
    - `VITE_TEAM1_URL` ~ `VITE_TEAM4_URL`: 각 조의 Vercel 주소 (`https://...`)
-   - `VITE_TEAM1_NAME` ~ `VITE_TEAM4_NAME`: 버튼에 표시할 서비스 이름 (선택)
+   - `VITE_TEAM1_NAME` ~ `VITE_TEAM4_NAME`: 버튼에 표시할 서비스 이름 (선택, 비우면 기본 이름 사용)
 4. **Deployments** 탭에서 최신 배포의 `...` > **Redeploy**를 누릅니다.
 
 > `VITE_` 변수는 빌드할 때 코드에 들어갑니다. 값을 바꾼 뒤에는 반드시 Redeploy해야 반영됩니다.
