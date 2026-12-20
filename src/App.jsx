@@ -32,6 +32,8 @@ export default function App() {
               className="tile rise"
               style={{ '--i': i + 1 }}
               href={ready ? t.href : undefined}
+              target={ready ? '_blank' : undefined}
+              rel={ready ? 'noopener noreferrer' : undefined}
               aria-disabled={ready ? undefined : 'true'}
               role={ready ? undefined : 'link'}
             >
