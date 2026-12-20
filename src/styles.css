@@ -81,6 +81,14 @@ body {
     background-color 200ms var(--ease);
 }
 
+.tile-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 6px;
+  color: var(--fg);
+  transition: color 200ms var(--ease);
+}
+
 .tile-no {
   font-size: 28px;
   font-weight: 600;
@@ -97,6 +105,7 @@ body {
   transition: color 200ms var(--ease);
 }
 
+.tile[aria-disabled='true'] .tile-icon,
 .tile[aria-disabled='true'] .tile-no {
   color: var(--sub);
 }
@@ -111,6 +120,7 @@ body {
     transform: scale(1.02);
     background: var(--face-hover);
   }
+  .tile:not([aria-disabled='true']):hover .tile-icon,
   .tile:not([aria-disabled='true']):hover .tile-no {
     color: var(--accent);
   }
@@ -156,6 +166,11 @@ body {
   .tile {
     border-radius: 22px;
   }
+  .tile-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -163,6 +178,7 @@ body {
     animation: none;
   }
   .tile,
+  .tile-icon,
   .tile-no,
   .tile-name {
     transition: none;
